@@ -1,6 +1,4 @@
-/* ===========================
-   RESET
-=========================== */
+/* RESET */
 
 * {
     margin: 0;
@@ -8,9 +6,7 @@
     box-sizing: border-box;
 }
 
-/* ===========================
-   GLOBAL STYLES
-=========================== */
+/* GLOBAL STYLES */
 
 body {
     font-family: "Inter", sans-serif;
@@ -22,9 +18,7 @@ body {
     margin: 0 auto;
 }
 
-/* ===========================
-   HEADER
-=========================== */
+/* HEADER */
 
 header {
     background-color: #ffffff;
@@ -37,18 +31,14 @@ header {
     padding: 20px 0;
 }
 
-/* ===========================
-   LOGO
-=========================== */
+/* LOGO */
 
 .logo img {
     width: 140px;
     display: block;
 }
 
-/* ===========================
-   NAVIGATION
-=========================== */
+/* NAVIGATION */
 
 .nav-links {
     display: flex;
@@ -220,3 +210,126 @@ header {
     font-size:18px;
 
 }
+
+/* PRICING SECTION */
+
+.pricing{
+    padding:100px 0;
+    background:#fff;
+}
+
+.section-subtitle{
+    text-align:center;
+    color:#6B7280;
+    margin-top:-40px;
+    margin-bottom:50px;
+}
+
+.pricing-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+}
+
+.pricing-card{
+
+    padding:48px;
+
+    border:1px solid #E5E7EB;
+
+    border-radius:12px;
+
+    background:#fff;
+
+}
+
+.plan{
+
+    font-size:14px;
+
+    font-weight:700;
+
+    color:#888;
+
+}
+
+.pricing-card h3{
+
+    font-size:64px;
+
+    margin-top:10px;
+
+}
+
+.price-info{
+
+    color:#888;
+
+    margin-bottom:24px;
+
+}
+
+.pricing-card hr{
+
+    border:none;
+
+    border-top:1px solid #E5E7EB;
+
+    margin-bottom:24px;
+
+}
+
+.pricing-card ul{
+
+    padding-left:20px;
+
+    margin-bottom:36px;
+
+}
+
+.pricing-card li{
+
+    margin-bottom:18px;
+
+    color:#444;
+
+}
+
+.pricing-card li::marker{
+
+    color:#2563EB;
+
+}
+
+.featured{
+
+    background:#0D1B2A;
+
+    color:white;
+
+}
+
+.featured hr{
+
+    border-top:1px solid rgba(255,255,255,.15);
+
+}
+
+.featured .plan{
+
+    color:#60A5FA;
+
+}
+
+.featured .price-info{
+
+    color:#AEB8C5;
+
+}
+
+.featured li{
+
+    color:#D8DEE9;
+
+}
+
