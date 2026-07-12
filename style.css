@@ -333,3 +333,86 @@ header {
 
 }
 
+/* ===========================
+   HACKATHON SECTION
+=========================== */
+
+.hackathon{
+    padding:100px 0;
+    background:linear-gradient(135deg,#1D4ED8,#2563EB);
+    color:white;
+    text-align:center;
+}
+
+.hackathon h2{
+
+    font-size:56px;
+
+    margin-bottom:24px;
+
+}
+
+.hackathon p{
+
+    max-width:700px;
+
+    margin:0 auto 60px;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+}
+
+.hackathon-stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:24px;
+
+    margin-bottom:50px;
+
+}
+
+.stat{
+
+    background:rgba(255,255,255,.12);
+
+    padding:30px;
+
+    border-radius:16px;
+
+    backdrop-filter:blur(10px);
+
+}
+
+.stat h3{
+
+    font-size:36px;
+
+    margin-bottom:10px;
+
+}
+
+.stat span{
+
+    color:#DCE8FF;
+
+}
+
+.hackathon .btn-primary{
+
+    background:white;
+
+    color:#1D4ED8;
+
+}
+
+.hackathon .btn-primary:hover{
+
+    background:#E5E7EB;
+
+}
+
