@@ -68,9 +68,7 @@ header {
     color: #1D4ED8;
 }
 
-/* ===========================
-   BUTTON
-=========================== */
+/* BUTTON */
 
 .btn-primary {
     display: inline-block;
@@ -86,4 +84,47 @@ header {
 
 .btn-primary:hover {
     background-color: #153990;
+}
+
+/* HERO SECTION */
+
+.hero {
+    height: 85vh;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, .65), rgba(0, 0, 0, .65)),
+        url("./assets/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.hero-content {
+    align-items: flex-start;
+    padding-top: 62px;
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 100px;
+
+}
+
+.hero-content em {
+    font-style: italic;
+}
+
+.hero-content h1 {
+    font-size: 72px;
+    font-weight: 800;
+    margin-bottom: 24px;
+}
+
+.hero-content p {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #E5E7EB;
 }
