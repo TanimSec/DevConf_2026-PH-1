@@ -1,35 +1,54 @@
-/* reset */
+/* ===========================
+   RESET
+=========================== */
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+
 body {
-    font-family: 'Inter', sans-serif;
+    font-family: "Inter", sans-serif;
 }
 
-/* Header */
-    header{
-        padding: 20px 10px;
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
 
+/* ===========================
+   HEADER
+=========================== */
 
-    }
+header {
+    background-color: #ffffff;
+}
 
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
-
+    padding: 20px 0;
 }
+
+/* ===========================
+   LOGO
+=========================== */
 
 .logo img {
-    height: 45px;
-
-
+    width: 140px;
+    display: block;
 }
+
+/* ===========================
+   NAVIGATION
+=========================== */
 
 .nav-links {
     display: flex;
@@ -40,21 +59,31 @@ body {
 .nav-links a {
     text-decoration: none;
     color: #575757;
+    font-size: 18px;
     font-weight: 400;
-
+    transition: color 0.3s ease;
 }
 
+.nav-links a:hover {
+    color: #1D4ED8;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
 .btn-primary {
+    display: inline-block;
     text-decoration: none;
-    background: #1D4ED8;
-    color: white;
-    padding: 12px 24px;
+    background-color: #1D4ED8;
+    color: #ffffff;
+    padding: 14px 28px;
     border-radius: 8px;
+    font-size: 16px;
     font-weight: 600;
-    transition: 0.3s;
+    transition: all 0.3s ease;
 }
 
 .btn-primary:hover {
-    background: #153990;
+    background-color: #153990;
 }
-
